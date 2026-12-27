@@ -1,0 +1,10 @@
+name: ara5670
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Child Safety at Home Planner — Local child safety at home planner with goals, tasks, deadlines and on-device reminders (ARA 5670, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5670:
+    main: src/main.cr
