@@ -1,0 +1,33 @@
+{
+ "n": 5670,
+ "name": "Child Safety at Home Planner",
+ "function": "Local child safety at home planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#80ffdb",
+ "layout": "kit",
+ "port": 56700,
+ "defaults": [
+  28.0,
+  7.0,
+  1.0,
+  10.0
+ ],
+ "result": [
+  21.0,
+  2.1,
+  17.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned child safety checks at home",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"34\" r=\"14\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"6\"/><path d=\"M28 102 q0-34 32-34 q32 0 32 34 M44 88 h32\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
